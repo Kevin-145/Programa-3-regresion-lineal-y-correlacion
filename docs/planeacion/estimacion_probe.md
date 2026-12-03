@@ -35,6 +35,6 @@ Con el factor histórico de ajuste PROBE C calculado sobre los Programas 1 y 2 (
 | Revisión de Código | 45 | 42 | Cerrada |
 | Compilación | 30 | 33 | Cerrada |
 | Pruebas | 95 | 74 | Cerrada |
-| Post-Mortem | 60 | Pendiente por cerrar | En curso |
-| **Total hasta Pruebas** | **420** | **373 (6 h 13 min)** | **En curso** |
-| **Total del proyecto** | **480 (8 h 00 min)** | **373 + Post-Mortem** | **Pendiente por cerrar** |
+| Post-Mortem | 60 | 63 | Cerrada |
+| **Total hasta Pruebas** | **420** | **373 (6 h 13 min)** | **Cerrada** |
+| **Total del proyecto** | **480 (8 h 00 min)** | **436 (7 h 16 min)** | **Cerrada (-9 % error)** |
